@@ -1,25 +1,25 @@
 class Ksp < Formula
   desc "A serverless, contract-based secret manager for agents"
   homepage "https://github.com/bruj0/keyspout"
-  version "1.0.2"
+  version "1.1.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bruj0/keyspout/releases/download/v1.0.2/ksp-aarch64-apple-darwin.tar.xz"
-      sha256 "d8987f96ba1959b3b3e6460fa0738f24f9cc3d21d1fd2b27500933c9203e09f0"
+      url "https://github.com/bruj0/keyspout/releases/download/v1.1.0/ksp-aarch64-apple-darwin.tar.xz"
+      sha256 "5418e9ca5db6ca3ccf0fdd3494bd65006bd685421214c6aeaa646ff1d7484b6e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bruj0/keyspout/releases/download/v1.0.2/ksp-x86_64-apple-darwin.tar.xz"
-      sha256 "37576c6e08870d8b66c3eb154cc541ccefa5064e207ef832eee00554fe9faf18"
+      url "https://github.com/bruj0/keyspout/releases/download/v1.1.0/ksp-x86_64-apple-darwin.tar.xz"
+      sha256 "45ef012a0a380fb2db7d8ece94ed85c9d634dacd97ee289d2b0a28a3217467f6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bruj0/keyspout/releases/download/v1.0.2/ksp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a718e40ec1ec8bff945ab5fa8b11975a19cdc43b47436590ec3c334a8b488908"
+      url "https://github.com/bruj0/keyspout/releases/download/v1.1.0/ksp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "19499b24300598de4beb2b5b9181798f97cec232ca98f6bd3218c7d37865a264"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bruj0/keyspout/releases/download/v1.0.2/ksp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b10e96b056f1860a6dd07baa782eb945f797c3e2a0058b87c6d0e992ab9cf9a4"
+      url "https://github.com/bruj0/keyspout/releases/download/v1.1.0/ksp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "bb410dbf19732b3157cbbf482701e8cff167e6f6854443676f239356addc44d0"
     end
   end
   license "MIT"
