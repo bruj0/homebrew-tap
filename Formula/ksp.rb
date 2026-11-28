@@ -1,25 +1,25 @@
 class Ksp < Formula
   desc "A serverless, contract-based secret manager for agents"
   homepage "https://github.com/bruj0/keyspout"
-  version "1.2.0"
+  version "1.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bruj0/keyspout/releases/download/v1.2.0/ksp-aarch64-apple-darwin.tar.xz"
-      sha256 "bc73c57c1439cbb796f12a7ff0acba479ddf04bbca8485de80377bb37f9c3031"
+      url "https://github.com/bruj0/keyspout/releases/download/v1.3.0/ksp-aarch64-apple-darwin.tar.xz"
+      sha256 "328dcf1773149026555de3b23f89425c68b8d271957feda00e8932d2c6d0344b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bruj0/keyspout/releases/download/v1.2.0/ksp-x86_64-apple-darwin.tar.xz"
-      sha256 "f639f50a724fb6ecc167156777f92092889097fcbd527f9352fa9779028feda6"
+      url "https://github.com/bruj0/keyspout/releases/download/v1.3.0/ksp-x86_64-apple-darwin.tar.xz"
+      sha256 "bde96fa2eb11c4749c235a0565140e8188535ada5a994a6b4b33526107891ffa"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bruj0/keyspout/releases/download/v1.2.0/ksp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f4e86caa95e6efde05c39b49cb84e9dcd8ce75a2f0db75e37b706782aea9e789"
+      url "https://github.com/bruj0/keyspout/releases/download/v1.3.0/ksp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c7938bd8e5e72cdd60f4c93558d3f075d6a0bdab533d7d490aa45b5643d826e8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bruj0/keyspout/releases/download/v1.2.0/ksp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d9ce4fcbf43cb7d6ecf0d101e7d9e9c723bbde1da2621bc15560631374db8e1d"
+      url "https://github.com/bruj0/keyspout/releases/download/v1.3.0/ksp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f2c4962a5f34c1531fc3c562598edd8e4a4de9402f7f978e0b3f01161e7f8867"
     end
   end
   license "MIT"
@@ -52,16 +52,16 @@ class Ksp < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "ksp"
+      bin.install "ksp", "ksp-op"
     end
     if OS.mac? && Hardware::CPU.intel?
-      bin.install "ksp"
+      bin.install "ksp", "ksp-op"
     end
     if OS.linux? && Hardware::CPU.arm?
-      bin.install "ksp"
+      bin.install "ksp", "ksp-op"
     end
     if OS.linux? && Hardware::CPU.intel?
-      bin.install "ksp"
+      bin.install "ksp", "ksp-op"
     end
 
     install_binary_aliases!
