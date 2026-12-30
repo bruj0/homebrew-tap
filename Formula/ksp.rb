@@ -1,25 +1,25 @@
 class Ksp < Formula
   desc "Local vault for agent secrets"
   homepage "https://bruj0.net/keyspout/"
-  version "2.0.0-beta.1"
+  version "2.0.0-beta.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bruj0/keyspout/releases/download/v2.0.0-beta.1/ksp-aarch64-apple-darwin.tar.xz"
-      sha256 "eaf6c2da17bcc27cee5d8d7d2d0ce23b99251611fde6677c5ef078db28f7bfdd"
+      url "https://github.com/bruj0/keyspout/releases/download/v2.0.0-beta.2/ksp-aarch64-apple-darwin.tar.xz"
+      sha256 "7be958473347a8d6269f67798f4f709e26fb85969d7b14b8e9fdb728f7bdb888"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bruj0/keyspout/releases/download/v2.0.0-beta.1/ksp-x86_64-apple-darwin.tar.xz"
-      sha256 "44e2bb5d162fdbdee76adbeba8aa2b78a764ded8f02e1d611eb9308b49b65d2a"
+      url "https://github.com/bruj0/keyspout/releases/download/v2.0.0-beta.2/ksp-x86_64-apple-darwin.tar.xz"
+      sha256 "50e4b7b3bbfaf903e6b42103c6eff32c296cf977a96d1676f2392e14ec6cb647"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bruj0/keyspout/releases/download/v2.0.0-beta.1/ksp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "55f86063e88fb05de214b4d8e465c5a8d00077c95193f42a7c72cc598251dc50"
+      url "https://github.com/bruj0/keyspout/releases/download/v2.0.0-beta.2/ksp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "734b9aa8eaacf5f2adc4670fe550f66d7a72cef67ac0f4df0112bb12070b8928"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bruj0/keyspout/releases/download/v2.0.0-beta.1/ksp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "4f2e8438d687f5b55ed96b11f96191b4d7c887c87e3af2def79f0be38da3e5aa"
+      url "https://github.com/bruj0/keyspout/releases/download/v2.0.0-beta.2/ksp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ff3b3ff950f28afaba411d5fc025aeaafd331e76b293cf90486700908e4ab8c5"
     end
   end
   license "MIT"
