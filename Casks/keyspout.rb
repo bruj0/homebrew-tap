@@ -1,6 +1,6 @@
 cask "keyspout" do
-  version "2.0.0-beta.2"
-  sha256 "dce66260f41effb03ae2e58b8a205367150d49a71aec99aadc866da27b31f574"
+  version "2.0.0"
+  sha256 "20faf6313149952160317113cd10f17f8008fcad4eac50a83efdbc7e553f9703"
 
   url "https://github.com/bruj0/keyspout/releases/download/v#{version}/Keyspout-#{version}-universal.dmg"
   name "Keyspout"
@@ -18,7 +18,7 @@ cask "keyspout" do
             pkgutil: "org.keyspout.desktop.setup"
 
   caveats <<~EOS
-    This beta uses ad hoc signatures. Apple has not notarized it.
+    This build uses ad hoc signatures. Apple has not notarized it.
     Finish setup in Terminal on the Operator desktop:
       /Library/KeyspoutSetup/Setup.command
     Quit both apps before uninstalling. Your CLI, account and vault stay on disk.
